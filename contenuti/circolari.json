@@ -39,6 +39,16 @@
       "testo": "Il 30 novembre 2026 è l'ultimo giorno utile per il versamento della seconda rata degli acconti delle imposte sui redditi e dell'Irap, oppure dell'intero importo per chi è tenuto al pagamento in un'unica soluzione. Attenzione al fatto che questo pagamento a differenza del primo acconto, non è rateizzabile.\n\nLa scadenza riguarda i contribuenti con periodo d'imposta coincidente con l'anno solare. Il versamento di novembre non può essere rateizzato, mentre è possibile utilizzare il metodo previsionale in alternativa a quello storico per determinare l'importo dovuto.\n\nL'obbligo interessa diverse categorie di contribuenti:\n\n-persone fisiche e titolari di partita Iva;\n-società di persone e società di capitali;\n-enti commerciali e non commerciali;\n-contribuenti in regime forfettario o di vantaggio;\n-soggetti tenuti al versamento della cedolare secca, dell'Ivie e dell'Ivafe.\nL'acconto complessivo è generalmente pari al 100% dell'imposta di riferimento, salvo specifiche disposizioni.",
       "fonte_url": "",
       "pubblicato": true
+    },
+    {
+      "id": "imu-2026",
+      "titolo": "Saldo IMU 2026",
+      "data": "2026-11-30",
+      "categoria": "Fisco",
+      "sommario": "scadenza del 16 dicembre, aliquote e pagamento",
+      "testo": "Il saldo IMU 2026 deve essere versato entro mercoledì 16 dicembre. La scadenza riguarda i proprietari e gli altri soggetti tenuti al pagamento dell'imposta municipale propria. Per calcolare l'importo occorre verificare le aliquote applicabili nel Comune in cui si trova l'immobile ed effettuare l'eventuale conguaglio rispetto all'acconto di giugno.\nIl saldo si determina calcolando l'imposta complessivamente dovuta per il 2026 e sottraendo quanto già versato in acconto.\nPer i fabbricati, la base imponibile si ottiene rivalutando del 5% la rendita catastale e applicando il moltiplicatore previsto per la categoria catastale.\nAlla base imponibile si applicano l'aliquota comunale e le eventuali agevolazioni, considerando quota e periodo di possesso.\nIl risultato determina l'imposta annuale, dalla quale sottrarre l'acconto di giugno.",
+      "fonte_url": "",
+      "pubblicato": true
     }
   ]
 }
