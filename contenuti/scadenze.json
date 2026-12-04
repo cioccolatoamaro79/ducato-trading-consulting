@@ -55,6 +55,54 @@
       "descrizione": "Comunicazione delle Liquidazioni Periodiche IVA (LIPE) per il terzo trimestre 2026.",
       "fonte_url": "",
       "pubblicato": true
+    },
+    {
+      "titolo": "LIQUIDAZIONE IVA MENSILE",
+      "data": "2026-12-16",
+      "categoria": "IVA",
+      "descrizione": "Autoliquidazione IVA relativa a novembre 2026 per i contribuenti mensili;\nVersamento tramite modello F24.",
+      "fonte_url": "",
+      "pubblicato": true
+    },
+    {
+      "titolo": "IMPOSTE",
+      "data": "2026-12-16",
+      "categoria": "Fisco",
+      "descrizione": "Per i contribuenti che hanno scelto il pagamento rateale delle imposte sui redditi\nversamento tramite mod. f24 ultima rata.",
+      "fonte_url": "",
+      "pubblicato": true
+    },
+    {
+      "titolo": "DATORI DI LAVORO",
+      "data": "2026-12-16",
+      "categoria": "Paghe e lavoro",
+      "descrizione": "Versamento tramite mod. f24 contributi INPS - ritenute IRPEF - addizionali relative alle retribuzioni corrisposte nel mese di novembre 2026",
+      "fonte_url": "",
+      "pubblicato": true
+    },
+    {
+      "titolo": "RITENUTE ACCONTO PROFESSIONISTI",
+      "data": "2026-12-16",
+      "categoria": "Imprese",
+      "descrizione": "Versamento delle ritenute d'acconto operate nel mese di novembre 26 sui compensi\ncorrisposti a Professionisti e lavoratori Autonomi tramite mod. f24.",
+      "fonte_url": "",
+      "pubblicato": true
+    },
+    {
+      "titolo": "SALDO IMU",
+      "data": "2026-12-16",
+      "categoria": "CAF e famiglie",
+      "descrizione": "Versamento saldo IMU per i proprietari della seconda casa tramite mod. f24.",
+      "fonte_url": "",
+      "pubblicato": true
+    },
+    {
+      "titolo": "ACCONTO IVA",
+      "data": "2026-12-28",
+      "categoria": "IVA",
+      "descrizione": "Versamento dell'acconto dell'IVA tramite mod. f24.",
+      "fonte_url": "",
+      "pubblicato": true
     }
   ]
 }
